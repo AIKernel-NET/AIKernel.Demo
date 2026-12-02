@@ -1,5 +1,7 @@
 # AIKernel.Demo
 
+This repository contains runnable AIKernel examples. The examples here pin the `0.1.3` package series. The current SDK packages are listed in the [AIKernel NuGet profile](https://www.nuget.org/profiles/AIKernel-NET).
+
 [日本語 README](README-ja.md)
 
 AIKernel.Demo is the user-facing sample workspace for the AIKernel 0.1.3 package

@@ -1,5 +1,7 @@
 # AIKernel.Demo
 
+このリポジトリはAIKernelの実行可能なサンプル集です。収録サンプルの依存は `0.1.3` 系に固定しています。現行SDKは [AIKernelのNuGet一覧](https://www.nuget.org/profiles/AIKernel-NET) を参照してください。
+
 [English README](README.md)
 
 AIKernel.Demo は、AIKernel 0.1.3 package family の利用者向け sample workspace です。
