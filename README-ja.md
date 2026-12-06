@@ -1,6 +1,6 @@
 # AIKernel.Demo
 
-このリポジトリはAIKernelの実行可能なサンプル集です。収録サンプルの依存は `0.1.3` 系に固定しています。現行SDKは [AIKernelのNuGet一覧](https://www.nuget.org/profiles/AIKernel-NET) を参照してください。
+このリポジトリの実行サンプルは .NET 10 を対象に、パッケージを 0.1.3 系に固定しています。[SDK 0.4.0 の用途別ガイド](https://aikernel.net/guides/0-4-0/)では .NET 11 プロジェクトへの導入方法を確認できます。
 
 [English README](README.md)
 
@@ -12,9 +12,7 @@ AIOS SDK において、AIKernel.Demo は OS の `/usr/share/examples` に相当
 公式 example workspace です。kernel runtime、provider、control、WASM、GPU、
 tools layer を組み合わせ、独自の AIOS distribution を構築する流れを示します。
 
-AIKernel には、公式 AIOS ディストリビューションである **AIKernel.Monolith** もあります。
-Monolith は 0.1.x 系の安定化後に全 SDK layer を統合する標準 AIOS として
-開発が開始されています。Demo はその layer を理解するための教材面を担います。
+Linux x64 向けの [AIKernel.Monolith 0.0.0 プレビュー](https://aikernel.net/guides/0-4-0/monolith/) は、aik CLI 0.4.0 で公式の署名付きカタログから導入できます。
 
 ## リポジトリの役割
 

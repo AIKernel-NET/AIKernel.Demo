@@ -1,6 +1,6 @@
 # AIKernel.Demo
 
-This repository contains runnable AIKernel examples. The examples here pin the `0.1.3` package series. The current SDK packages are listed in the [AIKernel NuGet profile](https://www.nuget.org/profiles/AIKernel-NET).
+The examples in this repository target .NET 10 and pin the 0.1.3 package series. For a .NET 11 project, follow the [SDK 0.4.0 installation guide](https://aikernel.net/en/guides/0-4-0/).
 
 [日本語 README](README-ja.md)
 
@@ -13,10 +13,7 @@ OS `/usr/share/examples` tree. It shows how users can assemble kernel runtime,
 providers, control, WASM, GPU, and tools layers into their own AIOS
 distribution.
 
-AIKernel also provides an official AIOS distribution, codenamed
-**AIKernel.Monolith**. Monolith has begun development as the standard AIOS that
-integrates all SDK layers after the 0.1.x line stabilizes; Demo remains the
-teaching surface for understanding those layers.
+Install the [AIKernel.Monolith 0.0.0 preview for Linux x64](https://aikernel.net/en/guides/0-4-0/monolith/) from the official signed catalog using aik CLI 0.4.0.
 
 ## Repository Role
 
